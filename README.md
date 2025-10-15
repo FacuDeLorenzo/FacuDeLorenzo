@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Facundo De Lorenzo
+# 👋 Hi, I'm Facundo De Lorenzo (Facu)
 
 I'm a **blockchain-oriented full-stack and DevOps developer**.  
 I help the ecosystem grow — mostly from the *outside* through dApps and tooling,  
