@@ -32,7 +32,7 @@ CI/CD · DDD · CQRS · Event Sourcing · SOLID · Microfrontends · Feature Fla
 ### 💼 Experience
 
 **WakeUp Labs** — *Software Developer*  
-*Jun 2024 – Present (Remote)*  
+*Jun 2024 – Apr 2026*  
 Focused on blockchain-related infrastructure and software design.
 
 **MG Group S.A.** — *Technical Lead & Project Leader*  
